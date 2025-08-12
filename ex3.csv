@@ -1,0 +1,11 @@
+age,gender,bmi,blood_pressure,cholestrol,condition
+58,<ale,21.4,151,221,1
+71,Male,13.8,114,224,1
+48,Male,17.9,145,200,1
+34,Female,15.8,143,248,0
+62,Female,22.7,132,230,1
+45,Female,25.1,154,200,0
+29,Male,16.8,121,299,1
+53,Female,20.9,138,276,1
+39,Male,18.5,130,243,1
+67,Female,31.7,134,295,0
